@@ -1,0 +1,121 @@
+id,text,label,matrix,phenomena
+1,yeh movie bahut acchi thi yaar,positive,hi,none
+2,Bhai the food was ekdum mast,positive,en,slang
+3,aaj ka match dekh ke maza aa gaya,positive,hi,none
+4,Ye phone ka camera is just too good,positive,en,intensifier
+5,mujhe uska gaana bahut pasand aaya,positive,hi,none
+6,kya baat hai! Superb performance by the team,positive,en,none
+7,bht badhiya service thi hotel ki,positive,hi,spelling_var
+8,Finally result aaya and I cleared the exam!!,positive,en,none
+9,ye restaurant ka khana is next level,positive,en,slang
+10,mood ekdum fresh ho gaya after the trip,positive,en,none
+11,teacher ne aaj bahut acche se samjhaya,positive,hi,none
+12,Delivery time pe aa gayi aur packing bhi achhi thi,positive,hi,spelling_var
+13,yaar this song is fire 🔥,positive,en,slang
+14,maine kabhi itni acchi book nahi padhi,positive,hi,negation
+15,bura nahi tha actually kaafi accha tha,positive,hi,negation|intensifier
+16,Paisa vasool movie hai full family entertainer,positive,hi,slang
+17,yeh app bahut kaam ki hai daily use ke liye,positive,hi,none
+18,Mast weather hai aaj chai pakode ka mann hai,positive,hi,slang
+19,Customer care wale ne turant problem solve kar di,positive,hi,none
+20,kal ki party was awesome yaar sab log aaye the,positive,en,none
+21,इस movie की story बहुत strong है,positive,hi,devanagari
+22,new laptop is super fast और battery भी अच्छी है,positive,en,devanagari
+23,ekdum jhakaas acting ki hai hero ne,positive,hi,slang
+24,itna sasta aur itna accha product mujhe expect nahi tha,positive,hi,negation
+25,pehle doubt tha but phone toh zabardast nikla,positive,hi,contrast
+26,shuru me slow tha lekin end bahut accha tha,positive,hi,contrast
+27,koi complaint nahi everything was perfect,positive,en,negation
+28,dil khush kar diya is gift ne,positive,hi,none
+29,gr8 kaam kiya bro proud of u,positive,en,spelling_var|slang
+30,vry nice yr mazaa aa gya,positive,hi,spelling_var
+31,Hats off to the doctors unhone meri maa ko bacha liya,positive,en,none
+32,team ne kamaal kar diya aaj,positive,hi,none
+33,acha laga tumse baat karke,positive,hi,spelling_var
+34,beautiful jagah hai ek baar zaroor jaana,positive,hi,none
+35,Ye series binge-worthy hai full recommend,positive,hi,slang
+36,thank you so much bhaiya aapne bahut help ki,positive,en,none
+37,kya mast goal maara Chhetri ne,positive,hi,slang
+38,itna pyaara bacha hai so cute,positive,hi,none
+39,naya update kaafi smooth hai koi lag nahi,positive,hi,negation
+40,best din tha life ka,positive,hi,none
+41,yeh movie bilkul bakwas thi,negative,hi,none
+42,Worst service ever paise barbaad,negative,en,intensifier
+43,mujhe bilkul pasand nahi aaya ye phone,negative,hi,negation
+44,Traffic itna zyada tha I missed my flight,negative,en,none
+45,khana thanda tha aur taste bhi ghatiya,negative,hi,none
+46,Phone 2 din me hi kharab ho gaya totally disappointed,negative,hi,none
+47,bht bekar experience tha yr,negative,hi,spelling_var
+48,ye teacher kuch bhi samjhata nahi hai,negative,hi,negation
+49,Delivery 10 din late aayi worst app,negative,en,none
+50,dimaag kharab kar diya is customer care ne,negative,hi,none
+51,wah kya service hai 3 ghante se line me khade hain,negative,hi,sarcasm
+52,great ab light bhi chali gayi perfect day,negative,en,sarcasm
+53,bahut hi badhiya khaana tha poora din pet kharab raha,negative,hi,sarcasm
+54,Thanks a lot Indian Railways phir se 5 ghante late,negative,en,sarcasm
+55,itna boring lecture tha neend aa gayi,negative,hi,intensifier
+56,ye kya bakchodi hai yaar refund kab milega,negative,hi,slang
+57,Paisa doob gaya iss course me kuch nahi sikhaya,negative,hi,negation
+58,acting toh theek thi but story ekdum faltu,negative,hi,contrast|slang
+59,pehle accha tha lekin update ke baad bahut slow hai,negative,hi,contrast
+60,hotel ka room bahut ganda tha bedsheet bhi dirty,negative,en,none
+61,ye sab dekh ke bahut gussa aata hai,negative,hi,none
+62,नया update बहुत buggy है app crash हो रहा है,negative,hi,devanagari
+63,service बिल्कुल bekar थी never coming again,negative,en,devanagari
+64,kuch accha nahi laga is trip me,negative,hi,negation
+65,Battery backup is pathetic ek din bhi nahi chalti,negative,en,negation
+66,ekdum faltu movie time waste,negative,hi,slang
+67,mera order cancel kar diya without any reason,negative,en,none
+68,dukaan wale ne bahut badtameezi ki,negative,hi,none
+69,nhi chahiye aisa product kabhi,negative,hi,spelling_var|negation
+70,itni mehngi aur quality zero,negative,hi,none
+71,haan haan bahut accha kaam kiya tumne sab barbaad kar diya,negative,hi,sarcasm
+72,result dekh ke dil toot gaya,negative,hi,none
+73,ye log kabhi time pe nahi aate,negative,hi,negation
+74,bahut bura laga sun ke,negative,hi,none
+75,Wifi har 5 min me disconnect ho raha hai so annoying,negative,en,none
+76,kitna ghatiya gaana hai ye,negative,hi,none
+77,mujhe aisa expect nahi tha tumse very disappointed,negative,en,negation
+78,lagta hai sab paise loot rahe hain,negative,hi,none
+79,wah bhai wah phir se exam postpone,negative,hi,sarcasm
+80,thoda bhi maza nahi aaya,negative,hi,negation
+81,kal meeting 10 baje hai office me,neutral,hi,none
+82,main abhi ghar ja raha hoon,neutral,hi,none
+83,Can you send me the notes jo sir ne diye the,neutral,en,none
+84,ye phone ka price kitna hai,neutral,hi,none
+85,aaj Delhi me baarish hone wali hai according to news,neutral,hi,none
+86,mera exam next week se start hai,neutral,en,none
+87,bus stop pe wait kar raha hoon,neutral,hi,none
+88,Kal market jaana hai sabzi lene,neutral,hi,none
+89,usne bola wo late aayega,neutral,hi,none
+90,The train 7 baje station pe aayegi,neutral,en,none
+91,kya tumne lunch kar liya,neutral,hi,none
+92,mere paas do options hai abhi,neutral,hi,none
+93,file share kar do on email,neutral,en,none
+94,नया phone कल launch होगा,neutral,hi,devanagari
+95,meeting का time 4 बजे है,neutral,hi,devanagari
+96,Ye movie Sunday ko release hogi,neutral,hi,none
+97,class aaj online hogi,neutral,hi,none
+98,mai kal tak reply kar dunga,neutral,hi,spelling_var
+99,bro tu kaha hai abhi,neutral,hi,slang
+100,yeh shop 9 baje khulti hai,neutral,hi,none
+101,maine order place kar diya hai,neutral,hi,none
+102,Please call me jab free ho,neutral,en,none
+103,uska ghar station ke paas hai,neutral,hi,none
+104,kal holiday hai ya nahi,neutral,hi,negation
+105,Pata nahi wo aayega ya nahi,neutral,hi,negation
+106,abhi tak result nahi aaya,neutral,hi,negation
+107,form bharne ki last date 30 hai,neutral,hi,none
+108,maine naya course join kiya hai python ka,neutral,hi,none
+109,Mujhe ek blue shirt chahiye size M,neutral,hi,none
+110,woh Mumbai shift ho gaya last month,neutral,hi,none
+111,kal ka plan kya hai,neutral,hi,none
+112,acha theek hai main dekh leta hoon,neutral,hi,spelling_var
+113,yr notes bhej de,neutral,hi,spelling_var|slang
+114,doctor ne 3 din ki dawai di hai,neutral,hi,none
+115,match 7:30 pm pe start hoga,neutral,en,none
+116,isme koi khas baat nahi hai normal hai,neutral,hi,negation
+117,price thoda zyada hai but quality bhi theek hai,neutral,hi,contrast
+118,kuch kuch scenes acche the kuch boring,neutral,hi,contrast
+119,mujhe nahi pata kaunsa better hai,neutral,hi,negation
+120,ghar pe sab theek hai,neutral,hi,none

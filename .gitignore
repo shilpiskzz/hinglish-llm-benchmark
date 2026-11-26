@@ -1,0 +1,12 @@
+# virtual environment (huge, recreate with: pip install -r requirements.txt)
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

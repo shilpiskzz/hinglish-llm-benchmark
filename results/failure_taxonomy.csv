@@ -1,0 +1,9 @@
+category,indicbert_v2_probe,lexicon_baseline,muril_probe,qwen2.5_1.5b_instruct,xlmr_sentiment
+contrast,6,3,5,2,2
+negation,12,5,13,5,3
+neutral_confusion,10,9,14,5,5
+polarity_flip,18,0,11,2,5
+sarcasm,4,6,5,3,2
+script_mixing,2,2,3,1,0
+slang,5,4,6,2,4
+spelling_variation,5,1,4,5,1

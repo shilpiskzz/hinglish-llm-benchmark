@@ -1,0 +1,6 @@
+model,accuracy,macro_f1
+xlmr_sentiment,0.817,0.818
+qwen2.5_1.5b_instruct,0.792,0.793
+lexicon_baseline,0.75,0.752
+indicbert_v2_probe,0.483,0.487
+muril_probe,0.492,0.477
